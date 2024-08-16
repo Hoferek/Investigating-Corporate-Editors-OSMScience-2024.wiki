@@ -1,4 +1,4 @@
-
+The following corporations were contacted as a part of this study. This table also includes the response received from these organizations and the number of editors listed on their OSMWiki page as of April 2024.
 Corporation | Response | Number of editors
 --- | --- | ---
 Amazon | No direct response, CEs not allowed to participate | 877
